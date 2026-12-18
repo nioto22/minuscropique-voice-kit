@@ -1,0 +1,5 @@
+{
+  "_comment": "SYNTHETIC response without utterances: the provider falls back to the first channel.",
+  "results": {"channels": [{"alternatives": [{"transcript": "Une seule phrase.", "confidence": 0.9,
+    "words": [{"start": 0.5, "end": 1.0}, {"start": 1.0, "end": 2.25}]}]}]}
+}

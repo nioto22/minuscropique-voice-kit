@@ -1,0 +1,12 @@
+{
+  "_comment": "SYNTHETIC response shaped after Deepgram's documented pre-recorded format; not a recording of a real call.",
+  "metadata": {"duration": 6.5},
+  "results": {
+    "channels": [{"detected_language": null, "alternatives": [{"transcript": "Bonjour. Le mandat est signé.", "confidence": 0.96}]}],
+    "utterances": [
+      {"start": 0.0, "end": 3.0, "transcript": "Bonjour.", "confidence": 0.98},
+      {"start": 3.0, "end": 5.5, "transcript": "Le mandat est signé.", "confidence": 0.95, "speaker": 0},
+      {"start": 5.5, "end": 6.5, "transcript": "Sous-titres réalisés par la communauté d'Amara.org", "confidence": 0.4}
+    ]
+  }
+}
